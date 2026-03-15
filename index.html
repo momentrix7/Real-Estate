@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Crest Realty — Elevating Modern Living</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__brand">
+        <span class="navbar__logo-icon"><i class="fas fa-building"></i></span>
+        <div>
+          <span class="navbar__name">Urban Crest Realty</span>
+          <span class="navbar__tagline">Elevating Modern Living</span>
+        </div>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#inquiry">Inquiry</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__subtitle anim-fade-up">Premium Real Estate in Bangalore</p>
+      <h1 class="hero__title anim-fade-up anim-d1">Discover Your <span class="gold">Dream Home</span> in the Heart of the City</h1>
+      <p class="hero__desc anim-fade-up anim-d2">Bangalore's most trusted realty partner — curating luxury apartments, premium villas, and prime commercial spaces across the city's finest neighbourhoods.</p>
+      <div class="hero__actions anim-fade-up anim-d3">
+        <a href="#properties" class="btn btn--primary"><i class="fas fa-search"></i> Search Properties</a>
+        <a href="#inquiry" class="btn btn--outline">Book a Consultation</a>
+      </div>
+      <div class="hero__stats anim-fade-up anim-d4">
+        <div class="hero__stat">
+          <strong>450+</strong>
+          <span>Properties Sold</span>
+        </div>
+        <div class="hero__stat">
+          <strong>12+</strong>
+          <span>Years Experience</span>
+        </div>
+        <div class="hero__stat">
+          <strong>98%</strong>
+          <span>Client Satisfaction</span>
+        </div>
+        <div class="hero__stat">
+          <strong>35+</strong>
+          <span>Awards Won</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== FEATURED PROPERTIES ==================== -->
+  <section class="properties" id="properties">
+    <div class="container">
+      <div class="section-header anim-fade-up">
+        <p class="section-header__label">Our Portfolio</p>
+        <h2 class="section-header__title">Featured <span class="gold">Properties</span></h2>
+        <p class="section-header__desc">Hand-picked residences across Bangalore's most sought-after locations.</p>
+      </div>
+
+      <div class="properties__filters anim-fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="apartment">Apartments</button>
+        <button class="filter-btn" data-filter="villa">Villas</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+      </div>
+
+      <div class="properties__grid">
+        <!-- Card 1 -->
+        <div class="prop-card anim-fade-up" data-type="apartment">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&h=400&fit=crop" alt="Skyline Residency" />
+            <span class="prop-card__badge">New Launch</span>
+            <span class="prop-card__price">₹1.85 Cr</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Skyline Residency</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> Whitefield, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-bed"></i> 3 BHK</span>
+              <span><i class="fas fa-bath"></i> 3 Baths</span>
+              <span><i class="fas fa-vector-square"></i> 1,850 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="prop-card anim-fade-up" data-type="villa">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" alt="Crest Villa" />
+            <span class="prop-card__badge badge--gold">Premium</span>
+            <span class="prop-card__price">₹4.50 Cr</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Crest Villa</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> Sarjapur Road, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-bed"></i> 4 BHK</span>
+              <span><i class="fas fa-bath"></i> 5 Baths</span>
+              <span><i class="fas fa-vector-square"></i> 3,200 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="prop-card anim-fade-up" data-type="apartment">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=400&fit=crop" alt="Urban Heights" />
+            <span class="prop-card__badge">Ready to Move</span>
+            <span class="prop-card__price">₹1.25 Cr</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Urban Heights</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> Koramangala, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-bed"></i> 2 BHK</span>
+              <span><i class="fas fa-bath"></i> 2 Baths</span>
+              <span><i class="fas fa-vector-square"></i> 1,200 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="prop-card anim-fade-up" data-type="commercial">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Commerce Hub" />
+            <span class="prop-card__badge badge--navy">Commercial</span>
+            <span class="prop-card__price">₹3.20 Cr</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Commerce Hub Tower</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> MG Road, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-building"></i> Office</span>
+              <span><i class="fas fa-car"></i> Parking</span>
+              <span><i class="fas fa-vector-square"></i> 2,500 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="prop-card anim-fade-up" data-type="villa">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop" alt="Palm Grove Villa" />
+            <span class="prop-card__badge badge--gold">Luxury</span>
+            <span class="prop-card__price">₹6.75 Cr</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Palm Grove Villa</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> Hebbal, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-bed"></i> 5 BHK</span>
+              <span><i class="fas fa-bath"></i> 6 Baths</span>
+              <span><i class="fas fa-vector-square"></i> 4,500 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="prop-card anim-fade-up" data-type="apartment">
+          <div class="prop-card__img">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop" alt="Metro Edge" />
+            <span class="prop-card__badge">Under Construction</span>
+            <span class="prop-card__price">₹95 Lac</span>
+          </div>
+          <div class="prop-card__body">
+            <h3 class="prop-card__title">Metro Edge Apartments</h3>
+            <p class="prop-card__location"><i class="fas fa-map-marker-alt"></i> Electronic City, Bangalore</p>
+            <div class="prop-card__meta">
+              <span><i class="fas fa-bed"></i> 2 BHK</span>
+              <span><i class="fas fa-bath"></i> 2 Baths</span>
+              <span><i class="fas fa-vector-square"></i> 1,050 sqft</span>
+            </div>
+            <a href="#inquiry" class="btn btn--sm btn--primary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__image anim-slide-right">
+        <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&h=700&fit=crop" alt="About Urban Crest Realty" />
+        <div class="about__experience">
+          <strong>12+</strong>
+          <span>Years of<br />Excellence</span>
+        </div>
+      </div>
+      <div class="about__text anim-slide-left">
+        <p class="section-header__label">About Us</p>
+        <h2 class="section-header__title">Bangalore's Premier <span class="gold">Real Estate</span> Partner</h2>
+        <p class="about__desc">Urban Crest Realty has been at the forefront of Bangalore's real estate landscape for over a decade. We specialise in premium residential and commercial properties across the city's most coveted neighbourhoods.</p>
+        <p class="about__desc">Our team of seasoned professionals combines market expertise with personalised service, ensuring every client finds a property that meets their aspirations and investment goals.</p>
+        <div class="about__highlights">
+          <div class="about__highlight">
+            <i class="fas fa-check-circle"></i>
+            <span>RERA Registered Agency</span>
+          </div>
+          <div class="about__highlight">
+            <i class="fas fa-check-circle"></i>
+            <span>Transparent Dealings</span>
+          </div>
+          <div class="about__highlight">
+            <i class="fas fa-check-circle"></i>
+            <span>End-to-End Assistance</span>
+          </div>
+          <div class="about__highlight">
+            <i class="fas fa-check-circle"></i>
+            <span>Legal & Loan Support</span>
+          </div>
+        </div>
+        <a href="#inquiry" class="btn btn--primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header anim-fade-up">
+        <p class="section-header__label">Our Strengths</p>
+        <h2 class="section-header__title">Why Choose <span class="gold">Urban Crest</span></h2>
+        <p class="section-header__desc">We go beyond just property sales — we build lasting relationships and secure your future.</p>
+      </div>
+      <div class="why-us__grid">
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Verified Properties</h3>
+          <p>Every listing is thoroughly verified for legal compliance, RERA registration, and quality standards.</p>
+        </div>
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-handshake"></i></div>
+          <h3>Trusted Partnerships</h3>
+          <p>We work with Bangalore's top builders — Prestige, Sobha, Brigade, Godrej and more.</p>
+        </div>
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Investment Advisory</h3>
+          <p>Data-driven property investment guidance to maximise your ROI in Bangalore's growth corridors.</p>
+        </div>
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-file-contract"></i></div>
+          <h3>Legal Assistance</h3>
+          <p>Complete legal support — documentation, registration, and title verification handled seamlessly.</p>
+        </div>
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-university"></i></div>
+          <h3>Home Loan Support</h3>
+          <p>Tie-ups with leading banks for the best home loan rates and hassle-free processing.</p>
+        </div>
+        <div class="why-card anim-fade-up">
+          <div class="why-card__icon"><i class="fas fa-headset"></i></div>
+          <h3>Dedicated Support</h3>
+          <p>A personal relationship manager to guide you from property search to key handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header anim-fade-up">
+        <p class="section-header__label">Testimonials</p>
+        <h2 class="section-header__title">What Our <span class="gold">Clients Say</span></h2>
+        <p class="section-header__desc">Trusted by hundreds of happy homeowners across Bangalore.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="test-card anim-fade-up">
+          <div class="test-card__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="test-card__text">"Urban Crest made our dream home a reality. Their team guided us through every step — from shortlisting to registration. Truly professional and reliable."</p>
+          <div class="test-card__author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Rajesh Kumar" />
+            <div>
+              <strong>Rajesh Kumar</strong>
+              <span>Purchased 3 BHK in Whitefield</span>
+            </div>
+          </div>
+        </div>
+        <div class="test-card anim-fade-up">
+          <div class="test-card__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="test-card__text">"Exceptional service and market knowledge. They found us the perfect villa within our budget in Sarjapur. The legal support was outstanding."</p>
+          <div class="test-card__author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Priya Sharma" />
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Purchased Villa in Sarjapur</span>
+            </div>
+          </div>
+        </div>
+        <div class="test-card anim-fade-up">
+          <div class="test-card__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="test-card__text">"As an NRI investor, I needed someone I could trust remotely. Urban Crest handled everything — site visits, documentation, and even interior setup."</p>
+          <div class="test-card__author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Arun Nair" />
+            <div>
+              <strong>Arun Nair</strong>
+              <span>NRI Investor — Koramangala</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INQUIRY ==================== -->
+  <section class="inquiry" id="inquiry">
+    <div class="container inquiry__inner">
+      <div class="inquiry__text anim-slide-right">
+        <p class="section-header__label">Contact Us</p>
+        <h2 class="section-header__title">Schedule a <span class="gold">Consultation</span></h2>
+        <p class="inquiry__desc">Whether you're buying, selling, or investing — our experts are here to guide you. Fill out the form and we'll get back to you within 24 hours.</p>
+        <div class="inquiry__contact-info">
+          <div class="inquiry__contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 80 4567 8900</span>
+            </div>
+          </div>
+          <div class="inquiry__contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <span>hello@urbancrest.in</span>
+            </div>
+          </div>
+          <div class="inquiry__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Head Office</strong>
+              <span>100 Feet Road, Indiranagar, Bangalore 560038</span>
+            </div>
+          </div>
+          <div class="inquiry__contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon – Sat: 9:30 AM – 7:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="inquiry__form anim-slide-left" id="inquiryForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="propType">Property Type</label>
+            <select id="propType">
+              <option value="">Select type</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Plot</option>
+              <option>Commercial Space</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="budget">Budget Range</label>
+            <select id="budget">
+              <option value="">Select budget</option>
+              <option>Under ₹50 Lac</option>
+              <option>₹50 Lac – ₹1 Cr</option>
+              <option>₹1 Cr – ₹3 Cr</option>
+              <option>₹3 Cr – ₹5 Cr</option>
+              <option>Above ₹5 Cr</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">
+          <i class="fas fa-paper-plane"></i> Submit Inquiry
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION / MAP ==================== -->
+  <section class="location" id="location">
+    <div class="container">
+      <div class="section-header anim-fade-up">
+        <p class="section-header__label">Visit Us</p>
+        <h2 class="section-header__title">Our <span class="gold">Location</span></h2>
+        <p class="section-header__desc">Located in the heart of Indiranagar, Bangalore — drop by for a consultation.</p>
+      </div>
+      <div class="location__map anim-fade-up">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.0090157846786!2d77.63824531482202!3d12.97194999085456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16897ff3e1c3%3A0xbcde6aaf36c3d1c4!2sIndiranagar%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Urban Crest Realty Location"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <div class="footer__brand">
+          <span class="navbar__logo-icon"><i class="fas fa-building"></i></span>
+          <div>
+            <span class="navbar__name">Urban Crest Realty</span>
+            <span class="navbar__tagline">Elevating Modern Living</span>
+          </div>
+        </div>
+        <p class="footer__about">Bangalore's trusted premium real estate agency — delivering excellence in property consulting since 2014.</p>
+        <div class="footer__socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#inquiry">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Property Types</h4>
+        <ul>
+          <li><a href="#">Luxury Apartments</a></li>
+          <li><a href="#">Premium Villas</a></li>
+          <li><a href="#">Commercial Spaces</a></li>
+          <li><a href="#">Plots &amp; Land</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Top Localities</h4>
+        <ul>
+          <li><a href="#">Whitefield</a></li>
+          <li><a href="#">Koramangala</a></li>
+          <li><a href="#">Indiranagar</a></li>
+          <li><a href="#">Sarjapur Road</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Urban Crest Realty. All rights reserved. | RERA Registered</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
